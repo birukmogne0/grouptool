@@ -1,49 +1,64 @@
-
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Team Calculator - november3rdyrsw</title>
 </head>
+
 <body>
 
-<h2>november3rdyrsw Team Calculator</h2>
+    <h2>november3rdyrsw Team Calculator</h2>
 
-<input type="number" id="num1" placeholder="First number">
-<input type="number" id="num2" placeholder="Second number">
-<br><br>
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+    <br><br>
 
-<!-- Abebe: Addition -->
-<button onclick="add()">Add (+)</button>
+    <!-- Abebe: Addition -->
+    <button onclick="add()">Add (+)</button>
 
-<!-- Subtraction -->
-<button onclick="sub()">Sub (-)</button>
+    <!-- Subtraction -->
+    <button onclick="sub()">Sub (-)</button>
 
-<!-- Abebe: Multiplication -->
-<button onclick="multiply()">Multiply (*)</button>
+    <!-- Abebe: Multiplication -->
+    <button onclick="multiply()">Multiply (*)</button>
 
-<h3>Result: <span id="res">0</span></h3>
+    <h3>Result: <span id="res">0</span></h3>
+    <!--division-->
+    <button onclick="divide()">Divide (/)</button>
 
-<script>
+    <h3>Result: <span id="res">0</span></h3>
 
-function add() {
-    let a = Number(document.getElementById("num1").value);
-    let b = Number(document.getElementById("num2").value);
-    document.getElementById("res").innerText = a + b;
-}
+    <script>
 
-function sub() {
-    let a = Number(document.getElementById("num1").value);
-    let b = Number(document.getElementById("num2").value);
-    document.getElementById("res").innerText = a - b;
-}
+        function add() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("res").innerText = a + b;
+        }
 
-// hashim: Multiplication
-function multiply() {
-    let a = Number(document.getElementById("num1").value);
-    let b = Number(document.getElementById("num2").value);
-    document.getElementById("res").innerText = a * b;
-}
 
-</script>
+        function sub() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("res").innerText = a - b;
+        }
+
+
+        // Abebe: Multiplication
+        function multiply() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("res").innerText = a * b;
+        }
+        //asmare:division
+        function divide() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("res").innerText = a / b;
+        }
+
+
+    </script>
 </body>
+
 </html>
