@@ -23,9 +23,15 @@
 
     <!-- Abebe: Multiplication -->
     <button onclick="multiply()">Multiply (*)</button>
+<<<<<<< HEAD
 
     <!-- Asmare: Division -->
+=======
+       <!--division-->
+>>>>>>> 9f6f4b2928bc925ecbf567ee9a08214c29d934b4
     <button onclick="divide()">Divide (/)</button>
+    <!-- Alamirew: Modulo -->
+    <button onclick="modulo()">Modulo (%)</button>
 
     <!-- Alamirew: Modulo -->
     <button onclick="modulo()">Modulo (%)</button>
@@ -61,6 +67,13 @@
             document.getElementById("res").innerText =
                 b !== 0 ? a / b : "Cannot divide by zero";
         }
+        // Alamirew:modulo
+        function modulo() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("res").innerText = a % b;
+        }
+
 
         // Alamirew: Modulo
         function modulo() {
