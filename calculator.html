@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 
@@ -24,9 +25,12 @@
     <button onclick="multiply()">Multiply (*)</button>
 
     <!-- Asmare: Division -->
-    <button onclick="divide()">Divide (/)</button>
-
+       <button onclick="divide()">Divide (/)</button>
+    <!-- Alamirew: Modulo -->
+    <button onclick="modulo()">Modulo (%)</button
+    <br>
     <h3>Result: <span id="res">0</span></h3>
+
 
     <script>
 
@@ -36,13 +40,11 @@
             document.getElementById("res").innerText = a + b;
         }
 
-
         function sub() {
             let a = Number(document.getElementById("num1").value);
             let b = Number(document.getElementById("num2").value);
             document.getElementById("res").innerText = a - b;
         }
-
 
         // Abebe: Multiplication
         function multiply() {
@@ -58,6 +60,12 @@
 
             document.getElementById("res").innerText =
                 b !== 0 ? a / b : "Cannot divide by zero";
+        }
+        // Alamirew:modulo
+        function modulo() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            document.getElementById("res").innerText = a % b;
         }
 
     </script>
