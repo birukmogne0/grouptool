@@ -11,6 +11,7 @@
 
     <input type="number" id="num1" placeholder="First number">
     <input type="number" id="num2" placeholder="Second number">
+
     <br><br>
 
     <!-- Abebe: Addition -->
@@ -22,8 +23,7 @@
     <!-- Abebe: Multiplication -->
     <button onclick="multiply()">Multiply (*)</button>
 
-    <h3>Result: <span id="res">0</span></h3>
-    <!--division-->
+    <!-- Asmare: Division -->
     <button onclick="divide()">Divide (/)</button>
 
     <h3>Result: <span id="res">0</span></h3>
@@ -48,15 +48,18 @@
             let b = Number(document.getElementById("num2").value);
             document.getElementById("res").innerText = a * b;
         }
-        //asmare:division
+
+        // Asmare: Division
         function divide() {
             let a = Number(document.getElementById("num1").value);
             let b = Number(document.getElementById("num2").value);
-            document.getElementById("res").innerText = a / b;
+
+            document.getElementById("res").innerText =
+                b !== 0 ? a / b : "Cannot divide by zero";
         }
 
-
     </script>
+
 </body>
 
 </html>
